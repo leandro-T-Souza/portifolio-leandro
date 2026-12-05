@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css">
+    <title>Leandro | Portifólio</title>
+  </head>
+
+  <body>
+       <div class="particulas"></div>
+
+
+    <nav class="navegacao">
+      <ul class="menu">
+        <li>
+          <a href="#inicio" class="menu-link">Início</a>
+        </li>
+        <li>
+          <a href="#sobre" class="menu-link">Sobre</a>
+        </li>
+        <li>
+          <a href="#projetos" class="menu-link">Projetos</a>
+        </li>
+        <li>
+          <a href="#contatos" class="menu-link">Contato</a>
+        </li>
+      </ul>
+    </nav>
+
+    <main id="inicio" class="cabecalho">
+            <img src="./img/leandro.jpg" alt="Foto de Leandro T.souza" class="foto-perfil" />
+            <h1>Leandro T.souza</h1>
+            <p class="cabecalho-subtitulo">Desenvolvedor Front-end</p>
+    </main>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre Mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">Olá! Sou um desenvolvedor front-end apaixonado por criar experiências web únicas e memoráveis. Combino código limpo com design moderno para desenvolver sites que não só funcionam perfeitamente, mas também impressionam visualmente.</p>
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Meus Projetos</h2>
+        <div class="projetos-caixa">
+
+            <div class="projetos-card">
+                <img src="./img/wide-coverage.png" alt="Projeto 1" class="projeto-imagem" />
+                <div class="caixa-textos-projeto">
+                <h3 class="info-projetos">Land Page</h3>
+                <p class="paragrafo-projetos">Wide coverage location</p>
+                </div>
+            </div>
+
+                <div class="projetos-card">
+                <img src="./img/advc.png" alt="Projeto 2" class="projeto-imagem" />
+                <div class="caixa-textos-projeto">
+                <h3 class="info-projetos">Adivocacia virtual</h3>
+                <p class="paragrafo-projetos">Legal Excellence and Commiment to Your Rights</p>
+                </div>
+            </div>
+
+                <div class="projetos-card">
+                <img src="./img/convert-money.png" alt="Projeto 3" class="projeto-imagem" />
+                <div class="caixa-textos-projeto">
+                <h3 class="info-projetos">Conversor de moeda digital</h3>
+                <p class="paragrafo-projetos">Real Dollar e Euro</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contatos" class="contatos">
+        <h2 class="contatos-titulo">Entre em Contato</h2>
+
+        <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+            <div class="grupo-form">
+            <input placeholder="Nome" class="campo-form" id="nome">
+            </div>
+            <div class="grupo-form">
+            <textarea class="campo-form" placeholder="Digite sua mensagem" rows="4" id="mensagem"></textarea>
+            </div>
+            
+            <button type="submit" class="botao-form">Enviar para o WhatsApp</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+
+  </body>
+
+</html>
